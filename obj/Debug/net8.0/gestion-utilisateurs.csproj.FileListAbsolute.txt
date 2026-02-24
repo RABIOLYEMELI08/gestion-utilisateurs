@@ -1,0 +1,14 @@
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\bin\Debug\net8.0\gestion-utilisateurs.exe
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\bin\Debug\net8.0\gestion-utilisateurs.deps.json
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\bin\Debug\net8.0\gestion-utilisateurs.runtimeconfig.json
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\bin\Debug\net8.0\gestion-utilisateurs.dll
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\bin\Debug\net8.0\gestion-utilisateurs.pdb
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\gestion-utilisateurs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\gestion-utilisateurs.AssemblyInfoInputs.cache
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\gestion-utilisateurs.AssemblyInfo.cs
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\gestion-utilisateurs.csproj.CoreCompileInputs.cache
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\gestion-utilisateurs.dll
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\refint\gestion-utilisateurs.dll
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\gestion-utilisateurs.pdb
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\gestion-utilisateurs.genruntimeconfig.cache
+C:\Users\Jordan Djidjou\source\repos\gestion-utilisateurs\gestion-utilisateurs\obj\Debug\net8.0\ref\gestion-utilisateurs.dll
